@@ -1,7 +1,8 @@
 # Exercício de Testes Unitários
 
 ## Objetivo
-Ruth Fernandes
+
+## Ruth Fernandes
 
 Este exercício tem como objetivo consolidar conhecimentos sobre testes unitários. Ele está dividido em duas partes principais:
 
